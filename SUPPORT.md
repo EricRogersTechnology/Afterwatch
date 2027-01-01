@@ -56,4 +56,4 @@ is uploaded unless you choose to share it. See the [Privacy Policy](PRIVACY.html
 
 ---
 
-© 2026 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)
+© 2027 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)
