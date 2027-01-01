@@ -39,10 +39,12 @@ Afterwatch keeps these in its own storage on your device:
 - For each card you check: its name, what was found and when, small pictures from the videos, and
   your marks, areas and time corrections. This lets it show a review again without the card.
 - Clips you save in the app. Opening them in Afterwatch takes Face ID, Touch ID or your passcode.
+- Copies of a card, only if you choose to copy one. The full videos stay on your device until you
+  delete the copy, and they aren't included in device backups.
 - Your settings, and a list of the links you made.
 
-If you back up your device to iCloud or a computer, that backup can include this information. It
-is governed by the choices you made for your backups.
+If you back up your device to iCloud or a computer, that backup can include this information,
+except copies of a card. It is governed by the choices you made for your backups.
 
 ## Changes to your card
 
@@ -57,8 +59,6 @@ Only when you choose it:
 - **Make a link** uploads a copy of one clip to **your own iCloud Drive**, and Apple makes a link
   to it. **Anyone who has the link can watch the clip** until it expires or you turn it off in
   Afterwatch. Someone who already downloaded a copy keeps it.
-- **Invite people** puts one clip in **your own iCloud** and shares it through Apple's iCloud
-  sharing. Apple may show the people in a share each other's name or contact details.
 - **Send or share** hands the clip or picture to the app or person you pick, such as Messages or
   Mail.
 - **Save to Photos** adds a clip or picture to your photo library. If you use iCloud Photos, it
@@ -66,6 +66,10 @@ Only when you choose it:
 - **Send Feedback** opens an email to the developer. It starts with the app version, your device
   model, your iOS version and a few scanning settings, all of which you can read and delete before
   you send it. It never includes your videos, card names or recording times on its own.
+- **Send the technical details** appears if a link gets stuck. It shares a short text with
+  the app or person you pick: how the upload went, the app version, your device model, your iOS
+  version, and conditions such as Wi-Fi or cellular, Low Power Mode and how warm the device is. It
+  never includes the clip or its name.
 
 iCloud is run by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The
 developer has no access to what's in your iCloud.
@@ -82,12 +86,13 @@ developer has no access to what's in your iCloud.
 - **Face ID**: to open saved clips, and to confirm before videos are deleted from a card. Apple
   does the check. Afterwatch only learns whether it worked.
 - **Photos, add only**: to save clips and pictures when you ask.
+- **Notifications**: asked for only if you want to be told when a link is ready.
 
 ## Deleting your information
 
 You can delete saved clips in Afterwatch at any time. Deleting the app removes what it kept on
-your device. Turn off your links and stop sharing clips **before** you delete the app, because
-those copies are in your iCloud and not on your device.
+your device. Turn off your links **before** you delete the app, because those copies are in your
+iCloud and not on your device.
 
 ## People in your videos
 
